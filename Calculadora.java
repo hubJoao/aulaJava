@@ -69,20 +69,17 @@ public class Calculadora {
                     resultado = somar(num1, num2);
                     System.out.println("Operação realizada com sucesso!");
                     break;
+
                 case 2:
                     resultado = subtrair(num1, num2);
                     System.out.println("Operação realizada com sucesso!");
                     break;
+
                 case 3:
                     resultado = multiplicar(num1, num2);
                     System.out.println("Operação realizada com sucesso!");
-                    if(b===){
-                        return "Erro: divisão por zero";
-                    }
-                      return a/b;
-                    }
-
                     break;
+
                 case 4:
                     try {
                         resultado = dividir(num1, num2);
@@ -92,9 +89,11 @@ public class Calculadora {
                         operacaoValida = false;
                     }
                     break;
+
                 case 0:
                     System.out.println("Encerrando a calculadora. Até logo!");
                     break;
+
                 default:
                     System.out.println("Opção inválida! Tente novamente.");
                     operacaoValida = false;
@@ -114,4 +113,3 @@ public class Calculadora {
         scanner.close();
     }
 }
-``
